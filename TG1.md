@@ -10,3 +10,7 @@
 ### 3.	Eficiência: O produto deve ser eficiente na resolução de problemas, como a escala de funcionários em academias 24h, ajudando a otimizar o gerenciamento da academia.
 ### 4.	Integração: O produto deve ser capaz de se integrar facilmente com outros sistemas, como GymPass e TotalPass, e ferramentas usados pela academia, para garantir uma experiência fluida e consistente para os clientes.
 ### 5.	Satisfação do cliente: O produto deve atender às expectativas dos clientes e proporcionar uma experiência satisfatória, ajudando a fidelizar os clientes e aumentar a retenção.
+
+
+## Diagrama de Caso de Uso
+![Captura de Tela (17)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/7960cfe9-fab0-41b4-a110-17dcf2a89dd8)
