@@ -11,7 +11,7 @@
 ### 4.	Integração: O produto deve ser capaz de se integrar facilmente com outros sistemas, como GymPass e TotalPass, e ferramentas usados pela academia, para garantir uma experiência fluida e consistente para os clientes.
 ### 5.	Satisfação do cliente: O produto deve atender às expectativas dos clientes e proporcionar uma experiência satisfatória, ajudando a fidelizar os clientes e aumentar a retenção.
 
-### Modelo de Caso de Uso: 
+# Modelo de Caso de Uso: 
 
 
 ## Diagrama de Caso de Uso
