@@ -12,6 +12,7 @@
 ### 5.	Satisfação do cliente: O produto deve atender às expectativas dos clientes e proporcionar uma experiência satisfatória, ajudando a fidelizar os clientes e aumentar a retenção.
 
 # Modelo de Caso de Uso: 
+[TG01.xlsx](https://github.com/akemitti/DesenvolvimentoDeSistemasII/files/12459341/TG01.xlsx)
 
 
 ## Diagrama de Caso de Uso
