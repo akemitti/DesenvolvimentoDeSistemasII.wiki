@@ -1,9 +1,9 @@
 # Modelo de Domínio
 ## Contexto: 
-### Estamos desenvolvendo um sistema de ponto de autoatendimento para academias, chamado OSS. O sistema permitirá que os usuários cadastrem seus dados, como objetivos na academia, peso, idade, altura e sexo. Além disso, o sistema oferecerá serviços como atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis.
+Estamos desenvolvendo um sistema de ponto de autoatendimento para academias, chamado OSS. O sistema permitirá que os usuários cadastrem seus dados, como objetivos na academia, peso, idade, altura e sexo. Além disso, o sistema oferecerá serviços como atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis.
 
 ## Problema: 
-### Um problema comum nas academias é a falta de orientação correta, o que pode levar à desistência dos alunos. Além disso, gerenciar a escala de funcionários em academias 24h pode ser um desafio.
+Um problema comum nas academias é a falta de orientação correta, o que pode levar à desistência dos alunos. Além disso, gerenciar a escala de funcionários em academias 24h pode ser um desafio.
 
 ## Fatores:
 
@@ -14,7 +14,7 @@
 * Satisfação do cliente: O produto deve atender às expectativas dos clientes.
 
 ## Solução:
-### O padrão “Carrinho de Compras” é comumente usado em e-commerces para facilitar o processo de compra para os clientes. Neste caso, podemos pensar no ponto de autoatendimento OSS como um “carrinho”, onde os usuários podem “adicionar” ou “remover” serviços (como cadastro de dados, atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis).
+O padrão “Carrinho de Compras” é comumente usado em e-commerces para facilitar o processo de compra para os clientes. Neste caso, podemos pensar no ponto de autoatendimento OSS como um “carrinho”, onde os usuários podem “adicionar” ou “remover” serviços (como cadastro de dados, atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis).
 
 Assim como um carrinho de compras em um e-commerce, o ponto de autoatendimento OSS deve permitir que os usuários visualizem claramente os serviços selecionados e o total geral (por exemplo, o total das mensalidades ou taxas associadas aos serviços selecionados). Além disso, deve ser criado um “pedido” com sua “fatura” correspondente dos serviços selecionados.
 
