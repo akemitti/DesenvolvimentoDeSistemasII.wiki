@@ -45,4 +45,5 @@ Um problema comum nas academias é a falta de orientação correta, o que pode l
 
 
 ## Diagrama de Caso de Uso
-![Captura de Tela (17)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/7960cfe9-fab0-41b4-a110-17dcf2a89dd8)
+![Captura de Tela (21)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/c46fd3e0-3a7c-40d0-be2c-9fee512de539)
+
