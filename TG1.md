@@ -32,12 +32,12 @@ Um problema comum nas academias é a falta de orientação correta, o que pode l
 3. Enviar Notificações: O instrutor pode enviar notificações para os usuários sobre suas aulas, como mudanças no horário ou cancelamentos.
 
 ### Ator "Administrador da Academia":
-1. Gerenciar Usuários: O administrador pode visualizar e gerenciar os dados dos usuários.
+1. Gerenciar Usuários: O administrador pode visualizar e gerenciar os dados dos usuários. Deve, também, poder criar, suspender ou excluir contas de usuário
 2. Gerenciar Serviços: O administrador pode adicionar, remover ou modificar os serviços oferecidos pelo ponto de autoatendimento OSS.
 3. Visualizar Relatórios: O administrador pode gerar e visualizar relatórios baseados nos dados dos usuários e nas interações dos usuários com o sistema.
 
 ### Ator "Administrador do Sistema":
-1. Gerenciar Contas de Usuário: O administrador do sistema pode criar, suspender ou excluir contas de usuário.
+1. Gerenciar Contas de Usuário: O administrador do sistema pode suspender ou excluir contas de usuário.
 2. Monitorar o Sistema: O administrador do sistema pode monitorar o desempenho e a utilização do sistema OSS para garantir que ele esteja funcionando corretamente.
 3. Atualizar o Sistema: O administrador do sistema pode instalar atualizações ou adicionar novos recursos ao sistema OSS.
 
