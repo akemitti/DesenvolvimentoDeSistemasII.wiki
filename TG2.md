@@ -13,6 +13,9 @@ Um problema comum nas academias é a falta de orientação correta, o que pode l
 * Integração: O produto deve ser capaz de se integrar facilmente com outros sistemas.
 * Satisfação do cliente: O produto deve atender às expectativas dos clientes.
 
+![Captura de Tela (20)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/090f3bd2-72f5-4f50-a686-6c3b83a031cd)
+
+
 ## Solução:
 O padrão “Carrinho de Compras” é comumente usado em e-commerces para facilitar o processo de compra para os clientes. Neste caso, podemos pensar no ponto de autoatendimento OSS como um “carrinho”, onde os usuários podem “adicionar” ou “remover” serviços (como cadastro de dados, atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis).
 
