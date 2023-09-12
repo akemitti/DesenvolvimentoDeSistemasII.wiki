@@ -45,5 +45,6 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 
 
 ## Diagrama de Caso de Uso
-![Captura de Tela (21)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/c46fd3e0-3a7c-40d0-be2c-9fee512de539)
+
+![Captura de Tela (22)](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/6f233cd0-7d66-499e-8fef-d79a4116895c)
 
