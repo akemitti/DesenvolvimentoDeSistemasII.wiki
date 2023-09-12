@@ -2,7 +2,7 @@
 ## •	Tem como objetivo estabelecer uma visão comum e definir o escopo básico do projeto.
  O ponto de autoatendimento vem se tornando cada vez mais recorrente e necessário na atualidade, devido à sua praticidade e excelência na experiência do usuário. O ponto de autoatendimento OSS tem como objetivo melhorar a experiência dos usuários nas academias, permitindo que eles cadastrem seus dados, como objetivos na academia, peso, idade, altura e sexo. A partir da análise desses dados e estatísticas, podemos indicar os melhores caminhos para cada aluno.
 Um problema comum nas academias é a falta de orientação correta, o que pode levar à desistência dos alunos. Com o ponto de autoatendimento OSS, os usuários têm acesso a informações precisas e personalizadas, o que pode ajudar a mantê-los motivados e comprometidos com seus objetivos.
-### Além disso, nossos pontos de autoatendimento também oferecem serviços como atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis. Isso proporciona aos usuários uma experiência mais completa e satisfatória em nossas academias.
+Além disso, nossos pontos de autoatendimento também oferecem serviços como atualização de dados cadastrais, alteração de formas de pagamento, quitação de pagamentos pendentes e visualização de aulas disponíveis. Isso proporciona aos usuários uma experiência mais completa e satisfatória em nossas academias.
 
 ## Critérios de Qualidade:
  1.	Facilidade de uso: O produto deve ser fácil de usar e intuitivo para os clientes, permitindo que eles acessem facilmente as informações e serviços disponíveis.
