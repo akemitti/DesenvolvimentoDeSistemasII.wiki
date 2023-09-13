@@ -12,6 +12,7 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
  5.	Satisfação do cliente: O produto deve atender às expectativas dos clientes e proporcionar uma experiência satisfatória, ajudando a fidelizar os clientes e aumentar a retenção.
 
 # Modelo de Caso de Uso: 
+## Casos de Uso por Ator
 
 ### Ator "Usuário":
 
@@ -40,6 +41,70 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 1. Gerenciar Contas de Usuário: O administrador do sistema pode suspender ou excluir contas de usuário.
 2. Monitorar o Sistema: O administrador do sistema pode monitorar o desempenho e a utilização do sistema OSS para garantir que ele esteja funcionando corretamente.
 3. Atualizar o Sistema: O administrador do sistema pode instalar atualizações ou adicionar novos recursos ao sistema OSS.
+
+## Caso de Uso resumido
+
+### Ator "Usuário":
+...
+
+### Ator "Instrutor da Academia":
+
+**Gerenciar Aulas:**
+1. Sistema abre menu de Aulas do instrutor (Adicionar, editar, excluir).
+2. Instrutor seleciona adicionar aula.
+3 sistema abre formulário de aulas.
+4. instrutor preenche com os dados da nova aula.
+
+**Visualizar lista de participantes:**
+1. Sistema abre o menu de Aulas do instrutor
+2. Instrutor clica para abrir lista de aulas
+3. Sistema exibe lista de aulas.
+4. Instrutor seleciona a aula desejada.
+5. Abre lista de participantes + dados da aula.
+
+**Enviar notificações:**
+1. Instrutor abre sistema OSS.
+2. Instrutor visualiza aulas e faz alterações.
+3. Sistema envia notificações para os alunos inscritos.
+
+### Ator "Administrador da Academia":
+
+**Gerenciar Usuários**
+1. Sistema abre menu do Administrador.
+2. Adm seleciona Usuários
+3. Sistema abre lista de usuários.
+4. Adm pode cadastrar ou excluir usuários da lista.
+
+**Visualizar relatórios**
+1. Sistema abre menu do Administrador.
+2. Adm seleciona Relatórios
+3. Sistema abre formulário de Novo Relatório e Lista de Relatórios passados.
+4. Adm visualiza com base nos dados de usuários e nas interações dos usuários com o sistema
+
+**Gerenciar serviços**
+1. Sistema abre menu do Administrador.
+2. Adm seleciona Serviços
+3. Sistema abre lista de Serviços disponibilizados na academia, com possibilidade de alterar descrições ou excluir.
+4. Adm seleciona opção desejada. 
+
+### Ator "Administrador do Sistema":
+
+**Gerenciar contas de usuário**
+1. Sistema abre menu do Administrador do Sistema.
+2. Adm seleciona Usuários
+3. Sistema abre lista de usuários.
+4. Adm pode excluir usuários da lista.
+
+**Atualizar o sistema**
+1. Sistema abre menu do Administrador do Sistema.
+2. o administrador do sistema instala a atualização recente
+3. o administrador insere um novo recurso no sistema
+
+**Monitorar o sistema**
+1. Sistema abre menu do Administrador do Sistema.
+2. o administrador monitora o desempenho do sistema OSS
+3. o administrador monitora a utilização do sistema OSS
+4. O administrador garante que o sistema esteja funcionando corretamente
 
 [TG01.xlsx](https://github.com/akemitti/DesenvolvimentoDeSistemasII/files/12459341/TG01.xlsx)
 
