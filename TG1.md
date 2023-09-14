@@ -55,7 +55,7 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 2. Usuário visualiza aulas e escolhe uma de sua preferência 
 
 
-**Alterar forma de pagamento: **
+**Alterar forma de pagamento:**
 1. Usuário entra na página de finanças e altera o método do pagamento, conforme sua preferência.
 2. Sistema muda pagamentos futuros para a forma de pagamento que o usuário escolheu
 
@@ -77,7 +77,7 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 2. Sistema retorna assunto da aula e horário da mesma.
 3. User escolhe uma aula e horário para deixar sua vaga reservada.
 
-**Cancelar Reservas de Aulas: **
+**Cancelar Reservas de Aulas:**
 1. User acessa as reservas feitas por ele
 2. O sistema mostra todas as reservas realizadas.
 3. O user escolhe a aula que deseja cancelar e realiza o cancelamento.
@@ -87,7 +87,7 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 2. Sistema devolve o histórico junto com um relátorio de evolução de Peso e carga usada por exercício.
 3. O sistema mostra de maneira simplificada sua evolução, mantendo informações como peso e altura sensuradas até o usuário escolher ver.
 
-**Receber Notificações: **
+**Receber Notificações:**
 1. Usuário aceita o termo para receber notificações.
 2. Sistema envia notificações de aulas, eventos e promoções da academia
 
