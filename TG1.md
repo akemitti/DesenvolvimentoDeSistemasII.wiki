@@ -45,7 +45,51 @@ Além disso, nossos pontos de autoatendimento também oferecem serviços como at
 ## Caso de Uso resumido
 
 ### Ator "Usuário":
-...
+**Cadastrar Dados:**
+1.	Sistema apresenta formulário inserção de dados do usuário;
+2.	Usuário insere seus dados;
+3.	Sistema recebe dados do usuário;
+
+**Verificar aulas:**
+1. Sistema mostra aulas disponíveis para o usuário;
+2. Usuário visualiza aulas e escolhe uma de sua preferência 
+
+
+**Alterar forma de pagamento: **
+1. Usuário entra na página de finanças e altera o método do pagamento, conforme sua preferência.
+2. Sistema muda pagamentos futuros para a forma de pagamento que o usuário escolheu
+
+**Pagamentos Pendentes:**
+1. Usuário pode acessar uma mensalidade pendente e realizar o pagamento 
+2. Sistema recebe o pagamento e tira a mensalidade da lista de pendencia 
+
+**Recomendações Personalizadas:**
+1. Usuário responde perguntas para informar o sistema sobre suas preferências.
+2. Sistema monta treino personalizado para o usuário e disponibiliza para ele acessar.
+
+**Receber Recomendações Personalizadas:** 
+1. Usuário entra na página de recomendações personalizadas
+2. Sistema apresenta as recomendações criadas.
+3. User escolhe um plano que se adeque a ele.
+
+**Reservar Aulas:**
+1. User acessa a aba de aulas.
+2. Sistema retorna assunto da aula e horário da mesma.
+3. User escolhe uma aula e horário para deixar sua vaga reservada.
+
+**Cancelar Reservas de Aulas: **
+1. User acessa as reservas feitas por ele
+2. O sistema mostra todas as reservas realizadas.
+3. O user escolhe a aula que deseja cancelar e realiza o cancelamento.
+
+**Visualizar Histórico de Atividades:**
+1. User acessa a aba de histórico.
+2. Sistema devolve o histórico junto com um relátorio de evolução de Peso e carga usada por exercício.
+3. O sistema mostra de maneira simplificada sua evolução, mantendo informações como peso e altura sensuradas até o usuário escolher ver.
+
+**Receber Notificações: **
+1. Usuário aceita o termo para receber notificações.
+2. Sistema envia notificações de aulas, eventos e promoções da academia
 
 ### Ator "Instrutor da Academia":
 
