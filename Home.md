@@ -1,1 +1,6 @@
-Welcome to the DS2 wiki!
+Grupo OSS 
+
+Gabriel Santana 
+Guilherme Farinassi
+Isabella Farabotti
+Natan Angelotti
