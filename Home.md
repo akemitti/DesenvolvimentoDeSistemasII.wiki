@@ -1,6 +1,6 @@
 Grupo OSS 
 
-Gabriel Santana 
-Guilherme Farinassi
-Isabella Farabotti
-Natan Angelotti
+* Gabriel Santana 
+* Guilherme Farinassi
+* Isabella Farabotti
+* Natan Angelotti
