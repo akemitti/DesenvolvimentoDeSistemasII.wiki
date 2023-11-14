@@ -3,3 +3,4 @@ Desenvolvemos um modelo de componentes que utiliza o OSS como principal elemento
 Nossa abordagem se baseia em utilizar o OSS como um componente central do sistema, permitindo a obtenção de informações relevantes para diversas operações, gerando relatórios, incluindo o cadastro de usuários e a verificação do status da conta durante as reservas de aulas.
 
 A integração do OSS como parte essencial de nosso modelo de componentes garante a coerência e a formalidade necessárias para o funcionamento eficiente do sistema. Além disso, o OSS também oferece serviços como visualização de aulas disponíveis, alteração de formas de pagamento, quitação de pagamentos pendentes e recomendações personalizadas. Isso proporciona aos usuários uma experiência mais completa e satisfatória em nossas academias.
+![oss](https://github.com/akemitti/DesenvolvimentoDeSistemasII/assets/141103573/0be11f28-f5d3-4310-a2b0-8b98941340bc)
